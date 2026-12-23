@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Mountains - Alpine Ascents</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- TEAM MEMBER 4: records, clubs, gallery, updates and guidelines -->
+    <header id="top">
+        <div class="logo-area"><div class="logo">AA</div><div><h2>Alpine Ascents</h2><small>Mountains are calling</small></div></div>
+        <button class="menu-btn" onclick="showMenu()">☰</button>
+        <nav id="mainMenu">
+            <a href="index.html">Home</a><a href="climbing.html">Climbing</a>
+            <a href="safety.html">Mountain safety</a><a class="active" href="explore.html">Explore</a>
+            <a href="about.html">About</a><a href="contact.html">Contact us</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner"><p class="little-title">MOUNTAINS AROUND THE WORLD</p><h1>Explore the<br><span>high places.</span></h1><p>Discover famous peaks, climbing communities and mountain photographs.</p></section>
+
+        <section class="section">
+            <div class="section-heading"><span>01</span><h2>Famous mountaineering records</h2></div>
+            <div class="record-table">
+                <div class="record-row record-head"><span>Mountain</span><span>Height</span><span>Location</span></div>
+                <div class="record-row"><span>Mount Everest</span><span>8,848.86 m</span><span>Nepal / China</span></div>
+                <div class="record-row"><span>K2</span><span>8,611 m</span><span>Pakistan / China</span></div>
+                <div class="record-row"><span>Kangchenjunga</span><span>8,586 m</span><span>Nepal / India</span></div>
+                <div class="record-row"><span>Lhotse</span><span>8,516 m</span><span>Nepal / China</span></div>
+            </div>
+            <p class="small-note">Heights are commonly cited figures. Always check current authoritative references for formal records.</p>
+        </section>
+
+        <section class="section image-section">
+            <div class="section-heading"><span>02</span><h2>Clubs and organizations</h2></div>
+            <p>These organizations are useful starting points for learning about climbing communities and mountain safety.</p>
+            <div class="cards three-cards">
+                <article class="info-card"><h3>Alpine Club</h3><p>United Kingdom</p><a href="https://www.alpine-club.org.uk/" target="_blank" rel="noopener">Visit website ↗</a></article>
+                <article class="info-card"><h3>American Alpine Club</h3><p>United States</p><a href="https://americanalpineclub.org/" target="_blank" rel="noopener">Visit website ↗</a></article>
+                <article class="info-card"><h3>Pakistan Alpine Club</h3><p>Pakistan</p><a href="https://alpineclub.org.pk/" target="_blank" rel="noopener">Visit website ↗</a></article>
+            </div>
+            <div class="location-box"><div><h3>Learning close to home</h3><p>Look for a local outdoor club or qualified mountain guide before planning a trip.</p></div></div>
+        </section>
+
+        <!-- TEAM MEMBER 4: horizontal gallery slider -->
+        <section class="section dark-section">
+            <div class="section-heading"><span>03</span><h2>Mountain gallery</h2></div>
+            <p class="gallery-intro">Use the arrows to move through the photographs.</p>
+            <div class="slider-area">
+                <button class="slide-button" type="button" onclick="moveGallery(-1)" aria-label="Previous photos">‹</button>
+                <div class="gallery" id="mountainGallery">
+                    <figure><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85" alt="Snowy mountain peaks"><figcaption>Snow covered peaks</figcaption></figure>
+                    <figure><img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=900&q=85" alt="Mountain landscape"><figcaption>Mountain landscape</figcaption></figure>
+                    <figure><img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=900&q=85" alt="High mountain range"><figcaption>High mountain range</figcaption></figure>
+                    <figure><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85" alt="Lake and mountains"><figcaption>Lake below the mountains</figcaption></figure>
+                    <figure><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=85" alt="Mountain under a starry sky"><figcaption>Mountains at night</figcaption></figure>
+                </div>
+                <button class="slide-button" type="button" onclick="moveGallery(1)" aria-label="Next photos">›</button>
+            </div>
+            <p class="small-note">Photos load from Unsplash when you have an internet connection.</p>
+            <div class="video-link"><a href="https://www.youtube.com/results?search_query=mountaineering+documentary" target="_blank" rel="noopener">Watch mountaineering videos on YouTube ↗</a></div>
+        </section>
+
+        <section class="section">
+            <div class="section-heading"><span>04</span><h2>Latest developments</h2></div>
+            <div class="two-col"><div><p class="lead">Technology is changing how climbers prepare for expeditions.</p><p>Satellite messengers, digital maps, weather models and improved materials can support planning. They do not replace experience or good decisions.</p></div>
+                <div class="fact-box"><h3>Keep learning</h3><p>For current mountain conditions and developments, check official park services, climbing organizations and local authorities.</p><a href="https://www.theuiaa.org/" target="_blank" rel="noopener">UIAA - International Climbing and Mountaineering Federation ↗</a></div>
+            </div>
+        </section>
+
+        <section class="section sand-section">
+            <div class="section-heading"><span>05</span><h2>General guidelines</h2></div>
+            <div class="guidelines">
+                <p>01. Plan your route and share your plan with someone you trust.</p>
+                <p>02. Check weather, access rules and local conditions.</p>
+                <p>03. Choose a route that matches your training and experience.</p>
+                <p>04. Go with qualified people when you are learning.</p>
+                <p>05. Carry suitable clothing, food, water and emergency equipment.</p>
+                <p>06. Respect wildlife, local communities and the natural environment.</p>
+                <p>07. Be ready to change your plan or turn back.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer><p>Alpine Ascents © 2026 | Student website project</p><a href="#top">Back to top ↑</a></footer>
+    <div class="ticker"><div>EXPLORE RESPONSIBLY &nbsp; • &nbsp; RESPECT THE MOUNTAINS &nbsp; • &nbsp; LEAVE NO TRACE</div></div>
+    <script src="script.js"></script>
+</body>
+</html>
